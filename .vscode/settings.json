@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "C:/workspace/flutter-work/flutter05/windows",
+    "[dart]": {
+        "editor.formatOnSave": false,
+        "editor.formatOnType": false,
+        "editor.formatOnPaste": false
+    }
+}
